@@ -95,6 +95,13 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 
 <br/>
 
+## 🎓 Formación complementaria y certificados
+
+- **Zabbix: Monitorización de Forma Proactiva** — Dolbuck Ciberseguridad *(jun. 2026)*
+- **SSH: imprescindible en tiempos modernos** — OpenWebinars *(nov. 2026)*
+
+<br/>
+
 ## 🎯 Cómo trabajo
 
 ```bash
