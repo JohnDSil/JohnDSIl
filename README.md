@@ -17,7 +17,7 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 **Busco:** prácticas FCT en administración de sistemas, redes, cloud/DevOps o soporte IT, donde pueda aprender de un equipo real y aportar desde el primer día.
 
 - 🗣️ **Idiomas:** castellano y catalán (maternos) · inglés técnico (lectura fluida de documentación y configuración)
-- 📚 **Ahora mismo:** seguridad en redes (802.1X/RADIUS, OpenVPN), infraestructura en AWS, contenedores (Docker/Kubernetes) y observabilidad (Prometheus/Grafana)
+- 📚 **Ahora mismo:** seguridad en redes (802.1X/RADIUS, OpenVPN), infraestructura en AWS, contenedores (Docker/Kubernetes) y observabilidad (Zabbix, Prometheus y Grafana)
 - 🧪 **Cómo aprendo:** montando laboratorios en AWS, KVM/Vagrant, VMware y VirtualBox, rompiéndolos y documentando la solución paso a paso
 
 <br/>
@@ -40,6 +40,7 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 **Servicios Web, Redes y Seguridad** &nbsp;
@@ -72,7 +73,7 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 | 🌐 **Redes & VPN** | DNS (BIND9), DHCP (Kea / ISC), OpenVPN (PKI y enrutamiento), túneles SSH (`-L`, `-R`, `-D`), TCP/IP |
 | 🛡️ **Seguridad** | Autenticación 802.1X WPA2-Enterprise (FreeRADIUS + `hostapd`), CA propia, HTTPS endurecido, UFW/`iptables`, backups |
 | 🕸️ **Servicios Web & Proxy** | Apache 2.4, Nginx, balanceo de carga con HAProxy, análisis de logs con GoAccess, stacks LAMP/LEMP, WordPress y Moodle |
-| ☁️ **Cloud, Contenedores & Monitorización** | Despliegues en AWS EC2, Docker, Kubernetes (Minikube/`kubectl`), Vagrant + KVM/Libvirt, Prometheus y Grafana |
+| ☁️ **Cloud, Contenedores & Monitorización** | Despliegues en AWS EC2, Docker, Kubernetes (Minikube/`kubectl`), Vagrant + KVM/Libvirt, Zabbix, Prometheus y Grafana |
 | 🗄️ **Bases de datos** | Administración de MySQL/MariaDB y PostgreSQL, consultas, copias de seguridad y restauración |
 
 <br/>
