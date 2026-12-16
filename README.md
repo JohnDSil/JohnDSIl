@@ -54,6 +54,7 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 
 **Automatización y Bases de Datos** &nbsp;
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -69,7 +70,7 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 | Área | Lo que he montado / administrado |
 | :--- | :--- |
 | 🐧 **Linux & Automatización** | Administración de Debian/Ubuntu, permisos, `systemd`, análisis de logs, scripting en Bash y Python, `cron` |
-| 🪟 **Windows Server** | Dominio con Active Directory, gestión de usuarios/grupos, GPOs y roles de servidor |
+| 🪟 **Windows Server** | Dominio con Active Directory, gestión de usuarios/grupos, GPOs, scripts PowerShell y roles de servidor |
 | 🌐 **Redes & VPN** | DNS (BIND9), DHCP (Kea / ISC), OpenVPN (PKI y enrutamiento), túneles SSH (`-L`, `-R`, `-D`), TCP/IP |
 | 🛡️ **Seguridad** | Autenticación 802.1X WPA2-Enterprise (FreeRADIUS + `hostapd`), CA propia, HTTPS endurecido, UFW/`iptables`, backups |
 | 🕸️ **Servicios Web & Proxy** | Apache 2.4, Nginx, balanceo de carga con HAProxy, análisis de logs con GoAccess, stacks LAMP/LEMP, WordPress y Moodle |
@@ -83,6 +84,8 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 | Proyecto | Qué encontrarás | Tecnologías |
 | :--- | :--- | :--- |
 | 🌐 [**Plataforma Web segura en AWS**](https://github.com/JohnDSil/ra3-servidores-web-asir) | Despliegue completo en AWS EC2 con Apache, Nginx, CA propia, HTTPS endurecido, HAProxy, GoAccess, configuraciones y scripts | AWS EC2, Debian 13, Nginx, Apache, HAProxy |
+| 🐳 [**Docker Observability Stack**](https://github.com/JohnDSil/docker-observability-stack) | Stack reproducible (`docker compose up`) con Nginx HTTPS endurecido, Prometheus + alertas, Grafana autoprovisionado, Node Exporter y cAdvisor | Docker Compose, Nginx, Prometheus, Grafana |
+| 🪟 [**Scripts PowerShell para Active Directory**](https://github.com/JohnDSil/windows-ad-powershell-scripts) | Automatización en Windows Server: alta masiva desde CSV (`-WhatIf`), auditoría de cuentas inactivas, backup de GPOs, healthchecks y auditoría SMB | PowerShell, Windows Server, Active Directory |
 | 🔐 [**Laboratorio 802.1X WPA2-Enterprise**](https://github.com/JohnDSil/sad-u2-t4-radius-8021x) | Autenticación de red empresarial con FreeRADIUS, `hostapd` y `dnsmasq`, diagramas de flujo y pruebas reales | FreeRADIUS, 802.1X, Linux, Redes |
 | 🔒 [**Servidor OpenVPN en AWS EC2**](https://github.com/JohnDSil/sad-u2-t3-openvpn-aws) | Infraestructura VPN en la nube con PKI, certificados de cliente, enrutamiento y verificación de túnel cifrado | OpenVPN, AWS EC2, Debian 13, PKI |
 | 📊 [**Monitorización con Prometheus y Grafana**](https://github.com/JohnDSil/prometheus-grafana) | Despliegue de métricas de varios servidores, pruebas de estrés, consultas PromQL y paneles de observabilidad | Prometheus, Grafana, Linux |
