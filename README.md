@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:02aab0,100:00cdac&text=Daniel%20Silva&fontSize=68&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Administrador%20de%20Sistemas%20%7C%20Redes%20%7C%20Seguridad&descSize=22&descAlignY=60&descColor=ffffff" alt="Banner Daniel Silva" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:02aab0,100:00cdac&text=Daniel%20Silva&fontSize=68&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Administrador%20de%20Sistemas%20%7C%20Redes%20%7C%20Seguridad%20%7C%20Cloud&descSize=21&descAlignY=60&descColor=ffffff" alt="Banner Daniel Silva" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=02aab0&center=true&vCenter=true&width=720&lines=Estudiante+de+2%C2%BA+de+ASIR+%C2%B7+Sevilla;Linux+%26+Windows+Server+%C2%B7+Active+Directory;Redes%2C+servicios+y+automatizaci%C3%B3n+con+Bash;Buscando+pr%C3%A1cticas+FCT+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=02aab0&center=true&vCenter=true&width=760&lines=Estudiante+de+2%C2%BA+de+ASIR+%C2%B7+Sevilla;Linux+%26+Windows+Server+%C2%B7+AWS+%C2%B7+Docker+%26+Kubernetes;Redes%2C+Seguridad+(802.1X%2C+OpenVPN)+y+Monitorizaci%C3%B3n;Buscando+pr%C3%A1cticas+FCT+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-**🟢 Disponible para FCT · Sevilla y alrededores**
+**🟢 Disponible para prácticas FCT · Sevilla y alrededores**
 
 </div>
 
@@ -12,42 +12,52 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro (Coria del Río, Sevilla). Me gusta que los sistemas funcionen de forma predecible: por eso automatizo lo repetitivo, documento lo que hago y pruebo mis copias de seguridad *antes* de necesitarlas.
+Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro (Coria del Río, Sevilla). Me gusta que los sistemas funcionen de forma predecible: por eso automatizo lo repetitivo, monitorizo lo crítico, documento cada despliegue y pruebo mis copias de seguridad *antes* de necesitarlas.
 
-**Busco:** prácticas FCT en administración de sistemas, redes o soporte IT, donde pueda aprender de un equipo real y aportar desde el primer día.
+**Busco:** prácticas FCT en administración de sistemas, redes, cloud/DevOps o soporte IT, donde pueda aprender de un equipo real y aportar desde el primer día.
 
 - 🗣️ **Idiomas:** castellano y catalán (maternos) · inglés técnico (lectura fluida de documentación y configuración)
-- 📚 **Ahora mismo:** administración avanzada de Linux, GPOs en Active Directory y despliegues LAMP/LEMP
-- 🧪 **Cómo aprendo:** montando laboratorios en VMware y VirtualBox, rompiéndolos y documentando la solución
+- 📚 **Ahora mismo:** seguridad en redes (802.1X/RADIUS, OpenVPN), infraestructura en AWS, contenedores (Docker/Kubernetes) y observabilidad (Prometheus/Grafana)
+- 🧪 **Cómo aprendo:** montando laboratorios en AWS, KVM/Vagrant, VMware y VirtualBox, rompiéndolos y documentando la solución paso a paso
 
 <br/>
 
-## 🛠️ Tecnologías
+## 🛠️ Tecnologías y herramientas
 
 <div align="center">
 
-**Sistemas** &nbsp;
+**Sistemas y Virtualización** &nbsp;
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Vagrant](https://img.shields.io/badge/Vagrant-1868F2?style=flat-square&logo=vagrant&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
 
-**Servicios y web** &nbsp;
+**Cloud, Contenedores y Monitorización** &nbsp;
+![AWS](https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Servicios Web, Redes y Seguridad** &nbsp;
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![HAProxy](https://img.shields.io/badge/HAProxy-106DA9?style=flat-square&logo=haproxy&logoColor=white)
+![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat-square&logo=openvpn&logoColor=white)
+![FreeRADIUS](https://img.shields.io/badge/FreeRADIUS_802.1X-02AAB0?style=flat-square&logo=securityscorecard&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)
 
-**Bases de datos** &nbsp;
+**Automatización y Bases de Datos** &nbsp;
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Herramientas** &nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
 
 </div>
 
@@ -57,24 +67,27 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 
 | Área | Lo que he montado / administrado |
 | :--- | :--- |
-| 🪟 **Windows Server** | Dominio con Active Directory, usuarios y grupos, GPOs, roles del servidor |
-| 🐧 **Linux** | Permisos, usuarios, servicios con systemd, revisión de logs, scripts Bash + cron |
-| 🌐 **Redes** | DNS (BIND9), DHCP (ISC), SSH, VPN, direccionamiento y protocolos TCP/IP |
-| 🕸️ **Web** | Stacks LAMP/LEMP con Apache y Nginx, WordPress y Moodle |
-| 🗄️ **Bases de datos** | Administración en MySQL/MariaDB y PostgreSQL, copias de seguridad y restauración |
-| 🛡️ **Seguridad** | Cortafuegos con UFW/iptables, certificados SSL/TLS, política de backups |
+| 🐧 **Linux & Automatización** | Administración de Debian/Ubuntu, permisos, `systemd`, análisis de logs, scripting en Bash y Python, `cron` |
+| 🪟 **Windows Server** | Dominio con Active Directory, gestión de usuarios/grupos, GPOs y roles de servidor |
+| 🌐 **Redes & VPN** | DNS (BIND9), DHCP (Kea / ISC), OpenVPN (PKI y enrutamiento), túneles SSH (`-L`, `-R`, `-D`), TCP/IP |
+| 🛡️ **Seguridad** | Autenticación 802.1X WPA2-Enterprise (FreeRADIUS + `hostapd`), CA propia, HTTPS endurecido, UFW/`iptables`, backups |
+| 🕸️ **Servicios Web & Proxy** | Apache 2.4, Nginx, balanceo de carga con HAProxy, análisis de logs con GoAccess, stacks LAMP/LEMP, WordPress y Moodle |
+| ☁️ **Cloud, Contenedores & Monitorización** | Despliegues en AWS EC2, Docker, Kubernetes (Minikube/`kubectl`), Vagrant + KVM/Libvirt, Prometheus y Grafana |
+| 🗄️ **Bases de datos** | Administración de MySQL/MariaDB y PostgreSQL, consultas, copias de seguridad y restauración |
 
 <br/>
 
-## 🚀 Proyectos destacados
-
-<!-- TODO: sustituye cada enlace por tu repositorio real y deja solo los que tengas terminados y documentados. -->
+## 🚀 Proyectos y laboratorios destacados
 
 | Proyecto | Qué encontrarás | Tecnologías |
 | :--- | :--- | :--- |
-| 📘 [**Guía de Kea DHCP**](https://github.com/JohnDSil/guia_kea) | Guía paso a paso para instalar y configurar el servidor DHCP Kea: subredes, reservas, opciones y comprobación del servicio | Debian/Ubuntu, Kea DHCP, redes |
-| 🐚 [**Scripts de administración**](https://github.com/JohnDSil/guia-scripting-bash) | Colección de scripts Bash para automatizar tareas repetitivas en servidores Linux | Bash, cron, Linux |
-| [**PHP desce cero**](https://github.com/JohnDSil/php_tutorial) | Guía básica desde cero de PHP | Xampp, Apache o Nginx |
+| 🌐 [**Plataforma Web segura en AWS**](https://github.com/JohnDSil/ra3-servidores-web-asir) | Despliegue completo en AWS EC2 con Apache, Nginx, CA propia, HTTPS endurecido, HAProxy, GoAccess, configuraciones y scripts | AWS EC2, Debian 13, Nginx, Apache, HAProxy |
+| 🔐 [**Laboratorio 802.1X WPA2-Enterprise**](https://github.com/JohnDSil/sad-u2-t4-radius-8021x) | Autenticación de red empresarial con FreeRADIUS, `hostapd` y `dnsmasq`, diagramas de flujo y pruebas reales | FreeRADIUS, 802.1X, Linux, Redes |
+| 🔒 [**Servidor OpenVPN en AWS EC2**](https://github.com/JohnDSil/sad-u2-t3-openvpn-aws) | Infraestructura VPN en la nube con PKI, certificados de cliente, enrutamiento y verificación de túnel cifrado | OpenVPN, AWS EC2, Debian 13, PKI |
+| 📊 [**Monitorización con Prometheus y Grafana**](https://github.com/JohnDSil/Prometeus-y-Grafana) | Despliegue de métricas de varios servidores, pruebas de estrés, consultas PromQL y paneles de observabilidad | Prometheus, Grafana, Linux |
+| ☸️ [**Guía práctica de Kubernetes**](https://github.com/JohnDSil/Kubernetes) | Administración con Minikube y `kubectl`: Pods, ReplicaSets, Deployments, Services y manifiestos YAML | Kubernetes, Contenedores, YAML |
+| 📘 [**Guía de Kea DHCP & Scripting Bash**](https://github.com/JohnDSil/guia_kea) · [**Bash**](https://github.com/JohnDSil/guia-scripting-bash) | Guías prácticas de administración de Kea DHCP (subredes, reservas, troubleshooting) y automatización en Bash | Kea DHCP, Bash, Debian/Ubuntu |
+| 📚 [**Plataforma de Apuntes ASIR**](https://johndsil.github.io/apuntes_asir/) ([repo](https://github.com/JohnDSil/apuntes_asir)) | Portal web de documentación técnica de ASIR generado con Material for MkDocs y desplegado con GitHub Actions | MkDocs, GitHub Actions, GitHub Pages |
 
 <br/>
 
@@ -86,14 +99,14 @@ Soy **Daniel Silva Reina**, estudiante de 2º de **ASIR** en el IES Rodrigo Caro
 
 echo "[+] PREVENCIÓN:      monitoriza lo crítico y prueba tus backups"
 echo "[+] AUTOMATIZACIÓN:  si lo haces dos veces, escríbelo en un script"
-echo "[+] SEGURIDAD:       mínimo privilegio, cortafuegos estricto"
+echo "[+] SEGURIDAD:       mínimo privilegio, cifrado y cortafuegos estricto"
 echo "[+] DOCUMENTACIÓN:   lo que no está documentado no existe"
 echo "[+] APRENDIZAJE:     cada fallo en el laboratorio es un caso resuelto"
 ```
 
 <br/>
 
-## 📊 GitHub
+## 📊 Actividad en GitHub
 
 <div align="center">
 
@@ -110,7 +123,7 @@ echo "[+] APRENDIZAJE:     cada fallo en el laboratorio es un caso resuelto"
 
 [![Email](https://img.shields.io/badge/Email-silvareinadaniel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:silvareinadaniel@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-silva-reina-710907347/)
-[![Ubicación](https://img.shields.io/badge/Coria_del_Río-Sevilla-2EA44F?style=for-the-badge&logo=google-maps&logoColor=white)](#)
+[![Web Apuntes](https://img.shields.io/badge/Apuntes_ASIR-GitHub_Pages-02AAB0?style=for-the-badge&logo=githubpages&logoColor=white)](https://johndsil.github.io/apuntes_asir/)
 
 </div>
 
